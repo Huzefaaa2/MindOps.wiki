@@ -1,3 +1,3 @@
 Welcome to the MindOps wiki!
-[MindOps-The-Dawn-of-Cognitive-Observability.pdf](https://github.com/user-attachments/files/23299993/MindOps-The-Dawn-of-Cognitive-Observability.pdf)
-[MindOps-The-Dawn-of-Cognitive-Observability.pptx](https://github.com/user-attachments/files/23300002/MindOps-The-Dawn-of-Cognitive-Observability.pptx)
+
+<img width="721" height="706" alt="Mindops_Cogn2" src="https://github.com/user-attachments/assets/def50f56-4cbb-43fa-897a-6e902f2c95b3" />
