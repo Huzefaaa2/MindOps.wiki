@@ -1,3 +1,17 @@
-Welcome to the MindOps wiki!
+# MindOps Wiki
 
-<img width="721" height="706" alt="Mindops_Cogn2" src="https://github.com/user-attachments/assets/def50f56-4cbb-43fa-897a-6e902f2c95b3" />
+Welcome to the **MindOps** wiki — a collection of research‑driven observability and autonomous‑operations projects.
+
+## 📁 Projects Overview
+
+| Project | Title | Status |
+|---------|-------|--------|
+| 1 | Cost‑Aware Adaptive Telemetry (CAAT) | **Implemented** |
+| 2 | Trace‑Native RAG for Root Cause (T‑RAG) | Coming Soon |
+| 3 | eBPF Coverage Bot | Coming Soon |
+| 4 | SLO Copilot + Trace‑Based Testing | Coming Soon |
+| 5 | Zero‑Touch Telemetry for Kubernetes | Coming Soon |
+| 6 | PII Guardrail Pre‑Ingest | Coming Soon |
+| 7 | Topology Graph RCA Engine | Coming Soon |
+
+Click on any project name to view detailed documentation.
