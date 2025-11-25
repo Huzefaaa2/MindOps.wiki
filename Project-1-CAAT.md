@@ -1,11 +1,11 @@
 # Project 1 – CAAT: Cost‑Aware Adaptive Telemetry
 
-![CAAT Architecture](images/caat_architecture.png)
-
 ## 1. Overview
 CAAT is an intelligent observability system that adaptively tunes telemetry levels using reinforcement learning, eBPF probes, cost forecasting, and AI contextual reasoning.
 
 ## 2. Architecture
+<img width="768" height="512" alt="caat_architecture" src="https://github.com/user-attachments/assets/b35a7e7d-c88e-4f57-b7fe-922ed894cf03" />
+
 ### Components
 - **eBPF Runtime Sensing Layer**
 - **OpenTelemetry Pipeline**
