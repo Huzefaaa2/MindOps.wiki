@@ -7,7 +7,7 @@ Welcome to the **MindOps** wiki — a collection of research‑driven observabil
 | Project | Title | Status |
 |---------|-------|--------|
 | 1 | Cost‑Aware Adaptive Telemetry (CAAT) | **Implemented** |
-| 2 | Trace‑Native RAG for Root Cause (T‑RAG) | Coming Soon |
+| 2 | Trace‑Native RAG for Root Cause (T‑RAG) | **Implemented**  |
 | 3 | eBPF Coverage Bot | Coming Soon |
 | 4 | SLO Copilot + Trace‑Based Testing | Coming Soon |
 | 5 | Zero‑Touch Telemetry for Kubernetes | Coming Soon |
