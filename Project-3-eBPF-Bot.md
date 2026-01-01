@@ -1,7 +1,5 @@
 # Project 3 – eBPF Coverage Bot
 
-<img width="1536" height="1024" alt="eBPF Coverage Bot" src="https://github.com/user-attachments/assets/686cdc9a-53b4-46a9-8192-c6a9b50f0f85" />
-
 The eBPF Coverage Bot simulates an observability feedback loop: it inspects coverage, decides what to probe next, processes that signal, and stores results — all while emitting traces, metrics, and logs through OpenTelemetry.
 
 ## Architecture
