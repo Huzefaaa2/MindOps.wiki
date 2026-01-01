@@ -46,3 +46,12 @@ flowchart TB
 | 7 | [Topology Graph RCA Engine](Project-7-Topology-Graph-RCA) | Coming Soon |
 
 Click on any project name to view detailed documentation.
+
+## 🔗 Project Deep Dives (LinkedIn)
+
+- **Project 1: CAAT** — Adaptive telemetry that learns to spend your observability budget where it matters most.  
+  https://www.linkedin.com/pulse/mindops-project-1-caat-cost-aware-adaptive-telemetry-edition-husain-ofgke
+- **Project 2: T‑RAG** — Trace‑native RAG that turns live telemetry into fast, explainable root cause analysis.  
+  https://www.linkedin.com/pulse/mindops-project-2-trag-tracenative-rag-root-cause-edition-husain-vcklf
+- **Project 3: eBPF Bot** — Closing the loop from coverage gaps to probe decisions with full telemetry.  
+  https://www.linkedin.com/pulse/mindops-project-3-ebpf-coverage-bot-completing-loop-huzefa-husain-rtdaf
