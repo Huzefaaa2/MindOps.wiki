@@ -1,1 +1,1 @@
-<img width="1536" height="1024" alt="ChatGPT Image Dec 29, 2025, 06_30_49 PM" src="https://github.com/user-attachments/assets/40d647ce-3977-40fc-bbdd-c8059b9500e8" />
+[Dominant Forces in AI,](https://www.linkedin.com/newsletters/dominant-forces-in-ai-7231479529104371712/) Subscribe Now to stay ahead with the latest in AI trends, innovations, and discussions.
