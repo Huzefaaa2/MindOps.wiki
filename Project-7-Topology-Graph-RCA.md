@@ -39,8 +39,11 @@ PYTHONPATH=projects/topology-graph-rca/src python3 -m topology_graph_rca.cli \
   --manifests projects/topology-graph-rca/examples/sample_k8s.yaml \
   --traces projects/topology-graph-rca/examples/sample_trace.json \
   --output out_report.json \
-  --output-dot out_graph.dot
+  --output-dot out_graph.dot \
+  --output-svg out_graph.svg
 ```
+
+Note: SVG output requires Graphviz (`dot`) installed.
 
 ## Scoring heuristic (MVP)
 
