@@ -40,9 +40,9 @@ flowchart TB
 | 1 | [Cost‑Aware Adaptive Telemetry (CAAT)](Project-1-CAAT) | **Implemented** |
 | 2 | [Trace‑Native RAG for Root Cause (T‑RAG)](Project-2-T-RAG) | **Implemented** |
 | 3 | [eBPF Coverage Bot](Project-3-eBPF-Bot) | **Implemented** |
-| 4 | [SLO Copilot + Trace‑Based Testing](Project-4-SLO-Copilot) | Coming Soon |
-| 5 | [Zero‑Touch Telemetry for Kubernetes](Project-5-Zero-Touch-Telemetry) | Coming Soon |
-| 6 | [PII Guardrail Pre‑Ingest](Project-6-PII-Guardrail) | Coming Soon |
+| 4 | [SLO Copilot + Trace‑Based Testing](Project-4-SLO-Copilot) | **Implemented** |
+| 5 | [Zero‑Touch Telemetry for Kubernetes](Project-5-Zero-Touch-Telemetry) | **Implemented** |
+| 6 | [PII Guardrail Pre‑Ingest](Project-6-PII-Guardrail) | **Implemented** |
 | 7 | [Topology Graph RCA Engine](Project-7-Topology-Graph-RCA) | Coming Soon |
 
 Click on any project name to view detailed documentation.
