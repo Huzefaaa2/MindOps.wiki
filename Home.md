@@ -20,6 +20,8 @@ that optimizes cost, closes instrumentation gaps, and accelerates root cause ana
 
 ## How MindOps works
 
+![MindOps Overview Diagram](images/mindops_overview.svg)
+
 ```mermaid
 flowchart LR
   subgraph Ingest["Workloads + Telemetry"]
