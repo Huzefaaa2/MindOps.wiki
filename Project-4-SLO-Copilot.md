@@ -24,6 +24,14 @@ flowchart LR
 - OpenSLO export (JSON + YAML) and JSON schema.
 - Integrations: CAAT, eBPF Bot, T‑RAG, and PII Guardrail.
 
+## Validation + Store + CI Gate
+
+| Capability | Description | CLI |
+| --- | --- | --- |
+| OpenSLO validation | Validate OpenSLO payloads against schema | `--validate-openslo` |
+| SLO store | Persist SLOs to JSON store (merge/replace) | `--slo-store`, `--store-mode` |
+| CI gate | Fail pipeline on SLO/test/guardrail violations | `python -m slo_copilot.ci_gate` |
+
 ## Quickstart
 
 From the repo root:
@@ -42,6 +50,31 @@ PYTHONPATH=projects/slo-copilot/src python3 -m slo_copilot.cli \
   --trace projects/slo-copilot/examples/sample_trace.json \
   --export-openslo projects/slo-copilot/exports/openslo.json \
   --export-openslo-yaml projects/slo-copilot/exports/openslo.yaml
+```
+
+Validate OpenSLO:
+
+```bash
+PYTHONPATH=projects/slo-copilot/src python3 -m slo_copilot.cli \
+  --trace projects/slo-copilot/examples/sample_trace.json \
+  --validate-openslo
+```
+
+Persist SLOs:
+
+```bash
+PYTHONPATH=projects/slo-copilot/src python3 -m slo_copilot.cli \
+  --trace projects/slo-copilot/examples/sample_trace.json \
+  --slo-store projects/slo-copilot/data/slo_store.json \
+  --store-mode merge
+```
+
+CI gate:
+
+```bash
+PYTHONPATH=projects/slo-copilot/src python3 -m slo_copilot.ci_gate \
+  --trace projects/slo-copilot/examples/sample_trace.json \
+  --fail-on any
 ```
 
 ## Key files

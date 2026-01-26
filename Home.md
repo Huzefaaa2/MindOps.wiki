@@ -47,6 +47,10 @@ flowchart TB
 
 Click on any project name to view detailed documentation.
 
+## 🧰 Tooling
+
+- [MindOps Orchestrator CLI](MindOps-Orchestrator) — unified CAAT + SLO Copilot + Zero‑Touch + T‑RAG flow.
+
 ## 🔗 Project Deep Dives (LinkedIn)
 
 - **Project 1: CAAT** — Adaptive telemetry that learns to spend your observability budget where it matters most.  

@@ -7,3 +7,4 @@
 * [Project 5 – Zero‑Touch Telemetry (Implemented)](Project-5-Zero-Touch-Telemetry.md)
 * [Project 6 – PII Guardrail (Implemented)](Project-6-PII-Guardrail.md)
 * [Project 7 – Topology Graph RCA (Implemented)](Project-7-Topology-Graph-RCA.md)
+* [MindOps Orchestrator CLI](MindOps-Orchestrator.md)
