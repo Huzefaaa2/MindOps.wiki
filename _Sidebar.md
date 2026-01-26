@@ -1,4 +1,3 @@
-# MindOps Projects
 * [Home](Home.md)
 * [Project 1 – CAAT](Project-1-CAAT.md)
 * [Project 2 – T‑RAG](Project-2-T-RAG.md)
