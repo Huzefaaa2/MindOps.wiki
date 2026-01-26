@@ -43,7 +43,7 @@ flowchart TB
 | 4 | [SLO Copilot + Trace‑Based Testing](Project-4-SLO-Copilot) | **Implemented** |
 | 5 | [Zero‑Touch Telemetry for Kubernetes](Project-5-Zero-Touch-Telemetry) | **Implemented** |
 | 6 | [PII Guardrail Pre‑Ingest](Project-6-PII-Guardrail) | **Implemented** |
-| 7 | [Topology Graph RCA Engine](Project-7-Topology-Graph-RCA) | Coming Soon |
+| 7 | [Topology Graph RCA Engine](Project-7-Topology-Graph-RCA) | **Implemented** |
 
 Click on any project name to view detailed documentation.
 

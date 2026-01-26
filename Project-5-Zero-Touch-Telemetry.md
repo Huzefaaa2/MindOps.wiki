@@ -20,8 +20,9 @@ flowchart LR
 - Auto‑planner for gateway/daemonset/sidecar modes.
 - Collector config + manifest generation.
 - Instrumentation env var plans and patch hints.
-- Helm chart for gateway/daemonset collectors.
-- OpenTelemetry Operator auto‑instrumentation samples.
+- Helm chart for gateway/daemonset/sidecar collectors.
+- Operator CRD + Instrumentation resources packaged in the chart.
+- Plan → apply workflow with `kubectl` patching.
 
 ## Quickstart
 
@@ -32,6 +33,16 @@ PYTHONPATH=projects/zero-touch-telemetry/src python3 -m zero_touch_telemetry.cli
   --output-dir out
 ```
 
+## Plan → Apply
+
+```bash
+PYTHONPATH=projects/zero-touch-telemetry/src python3 -m zero_touch_telemetry.cli \
+  --manifests projects/zero-touch-telemetry/examples/sample_k8s.yaml \
+  --mode gateway \
+  --output-dir out \
+  --apply
+```
+
 ## Helm
 
 ```bash
@@ -40,14 +51,21 @@ helm install ztt projects/zero-touch-telemetry/deploy/helm/zero-touch-telemetry 
   --set collector.exporters[0]=logging
 ```
 
-## OpenTelemetry Operator
+Sidecar mode:
 
 ```bash
-kubectl apply -f projects/zero-touch-telemetry/deploy/otel-operator/instrumentation.yaml
+helm install ztt projects/zero-touch-telemetry/deploy/helm/zero-touch-telemetry --set mode=sidecar
+```
+
+Enable operator resources:
+
+```bash
+helm install ztt projects/zero-touch-telemetry/deploy/helm/zero-touch-telemetry \
+  --set operator.enabled=true
 ```
 
 ## Key files
 
 - `projects/zero-touch-telemetry/src/zero_touch_telemetry/cli.py`
-- `projects/zero-touch-telemetry/src/zero_touch_telemetry/planner.py`
+- `projects/zero-touch-telemetry/src/zero_touch_telemetry/apply.py`
 - `projects/zero-touch-telemetry/deploy/helm/zero-touch-telemetry/`

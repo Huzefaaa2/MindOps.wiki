@@ -6,4 +6,4 @@
 * [Project 4 – SLO Copilot (Implemented)](Project-4-SLO-Copilot.md)
 * [Project 5 – Zero‑Touch Telemetry (Implemented)](Project-5-Zero-Touch-Telemetry.md)
 * [Project 6 – PII Guardrail (Implemented)](Project-6-PII-Guardrail.md)
-* [Project 7 – Topology Graph RCA](Project-7-Topology-Graph-RCA.md)
+* [Project 7 – Topology Graph RCA (Implemented)](Project-7-Topology-Graph-RCA.md)
