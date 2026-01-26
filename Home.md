@@ -2,6 +2,129 @@
 
 Welcome to the **MindOps** wiki — a collection of research‑driven observability and autonomous‑operations projects.
 
+## Why MindOps exists (the problem)
+
+Modern enterprises face telemetry overload, slow RCA, rising observability costs, and compliance risk
+from sensitive data in logs/traces. MindOps solves this by treating observability as an adaptive system
+that optimizes cost, closes instrumentation gaps, and accelerates root cause analysis.
+
+## What’s unique
+
+| Capability | Benefit |
+| --- | --- |
+| Closed‑loop observability | Telemetry decisions adapt in real time |
+| Trace‑native intelligence | RCA grounded in real traces, not just docs |
+| Cost‑aware policies | Budget‑guided sampling to control spend |
+| Privacy guardrails | PII redaction before export |
+| Modular constellation | Projects interoperate without lock‑in |
+
+## How MindOps works
+
+```mermaid
+flowchart LR
+  subgraph Ingest["Workloads + Telemetry"]
+    Apps[Services/Apps]
+    Apps --> OTEL[OpenTelemetry]
+  end
+
+  subgraph Collect["Adaptive Collection"]
+    CAAT[CAAT]
+    ZTT[Zero‑Touch Telemetry]
+    EBPF[eBPF Bot]
+  end
+
+  subgraph Analyze["Intelligence Layer"]
+    TRAG[T‑RAG RCA]
+    SLO[SLO Copilot]
+    TOPO[Topology RCA]
+  end
+
+  subgraph Guard["Governance"]
+    PII[PII Guardrail]
+    POLICY[Guardrails]
+  end
+
+  Apps --> ZTT --> CAAT --> OTEL
+  EBPF --> CAAT
+  OTEL --> PII --> TRAG
+  OTEL --> SLO --> POLICY
+  OTEL --> TOPO --> TRAG
+
+  classDef ingest fill:#E3F2FD,stroke:#1E88E5,color:#0D47A1;
+  classDef collect fill:#E8F5E9,stroke:#2E7D32,color:#1B5E20;
+  classDef analyze fill:#FFF3E0,stroke:#EF6C00,color:#E65100;
+  classDef guard fill:#FCE4EC,stroke:#C2185B,color:#880E4F;
+  class Apps,OTEL ingest;
+  class CAAT,ZTT,EBPF collect;
+  class TRAG,SLO,TOPO analyze;
+  class PII,POLICY guard;
+```
+
+## Detailed system flow
+
+```mermaid
+flowchart TB
+  subgraph Runtime["Runtime + Signals"]
+    Workloads[Microservices/Apps]
+    Kernel[eBPF Probes]
+    SDKs[OTEL SDKs]
+  end
+
+  subgraph Collect["Collection + Control"]
+    ZTT[Zero‑Touch Telemetry]
+    OTEL[OTEL Collectors]
+    Budget[Telemetry Budget Engine]
+    RL[RL Policy Optimizer]
+  end
+
+  subgraph Intelligence["Reasoning + RCA"]
+    TRAG[T‑RAG RCA]
+    Topo[Topology Graph RCA]
+    SLO[SLO Copilot]
+  end
+
+  subgraph Governance["Governance + Safety"]
+    PII[PII Guardrail]
+    Gate[CI / Guardrail Gates]
+  end
+
+  Workloads --> SDKs --> ZTT --> OTEL
+  Kernel --> OTEL
+  OTEL --> Budget --> RL --> OTEL
+  OTEL --> PII --> TRAG
+  OTEL --> Topo --> TRAG
+  OTEL --> SLO --> Gate
+  SLO --> RL
+
+  classDef runtime fill:#E3F2FD,stroke:#1565C0,color:#0D47A1;
+  classDef collect fill:#E8F5E9,stroke:#2E7D32,color:#1B5E20;
+  classDef intel fill:#FFF3E0,stroke:#EF6C00,color:#E65100;
+  classDef gov fill:#FCE4EC,stroke:#C2185B,color:#880E4F;
+  class Workloads,Kernel,SDKs runtime;
+  class ZTT,OTEL,Budget,RL collect;
+  class TRAG,Topo,SLO intel;
+  class PII,Gate gov;
+```
+
+## Ecosystem fit
+
+| Layer | MindOps role | Example tools |
+| --- | --- | --- |
+| Instrumentation | Auto‑wires OTEL collectors | OpenTelemetry, eBPF |
+| Observability | Feeds telemetry to backends | Jaeger, Prometheus, Grafana |
+| AI/RCA | Synthesizes RCA insights | LLMs, vector stores |
+| Governance | Enforces SLOs + privacy | CI/CD gates, SIEM |
+
+## Enterprise adoption
+
+| Team | How they use MindOps |
+| --- | --- |
+| SRE/Platform | Zero‑Touch collector automation |
+| Reliability | SLO Copilot + guardrail gates |
+| Incident response | T‑RAG + Topology RCA |
+| Finance/Ops | CAAT cost control |
+| Security/Compliance | PII Guardrail pre‑ingest |
+
 ## 🧭 MindOps Constellation
 
 ```mermaid
