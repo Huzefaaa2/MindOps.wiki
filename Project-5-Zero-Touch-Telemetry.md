@@ -3,6 +3,17 @@
 Zero‑Touch Telemetry discovers Kubernetes workloads and services, plans an OpenTelemetry
 collector topology, and emits ready‑to‑apply configs and manifests with minimal manual wiring.
 
+## Architecture
+
+```mermaid
+flowchart LR
+  Manifests[K8s Manifests] --> Discovery[Service Discovery]
+  Discovery --> Planner[Collector Planner]
+  Planner --> Config[OTEL Config]
+  Planner --> Manifest[Collector Manifests]
+  Planner --> Patches[Instrumentation Patches]
+```
+
 ## What’s implemented
 
 - Manifest discovery for Deployments/StatefulSets/DaemonSets + Services.

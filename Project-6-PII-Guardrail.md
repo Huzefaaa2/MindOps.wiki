@@ -3,6 +3,15 @@
 PII Guardrail redacts sensitive data before logs and traces enter observability pipelines.
 It ships with regex‑based detection, credit‑card validation, and a CLI for batch scrubbing.
 
+## Architecture
+
+```mermaid
+flowchart LR
+  Logs[Logs/Traces] --> Scrubber[PII Scrubber]
+  Scrubber --> Redacted[Redacted Output]
+  Scrubber --> Report[Redaction Report]
+```
+
 ## What’s implemented
 
 - Email, SSN, phone, IPv4, credit‑card, and API‑key detection.

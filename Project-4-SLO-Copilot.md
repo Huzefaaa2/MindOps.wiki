@@ -4,6 +4,18 @@ SLO Copilot generates SLOs from real traces, validates them with trace‑based t
 emits guardrail snippets to enforce reliability gates. It integrates with CAAT for
 sampling guidance, eBPF Bot for coverage signals, and T‑RAG for RCA when SLOs fail.
 
+## Architecture
+
+```mermaid
+flowchart LR
+  Traces[Trace Data] --> Copilot[SLO Copilot]
+  Copilot --> Tests[Trace-Based Tests]
+  Copilot --> Policies[Guardrail Policies]
+  Copilot --> CAAT[CAAT Sampling]
+  Copilot --> EBPF[eBPF Coverage Bot]
+  Copilot --> TRAG[T-RAG RCA]
+```
+
 ## What’s implemented
 
 - SLO generation from latency/error/availability baselines.
