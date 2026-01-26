@@ -8,3 +8,7 @@
 * [Project 6 – PII Guardrail (Implemented)](Project-6-PII-Guardrail.md)
 * [Project 7 – Topology Graph RCA (Implemented)](Project-7-Topology-Graph-RCA.md)
 * [MindOps Orchestrator CLI](MindOps-Orchestrator.md)
+* [MindOps Control Plane API](MindOps-Control-Plane.md)
+* [Enterprise Day‑Zero Demo Pack](Enterprise-Day-Zero-Demo.md)
+* [Data‑Flow Security Model](Data-Flow-Security-Model.md)
+* [Enterprise Adoption Guide](Enterprise-Adoption-Guide.md)

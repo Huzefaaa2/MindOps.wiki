@@ -127,6 +127,13 @@ flowchart TB
 | Finance/Ops | CAAT cost control |
 | Security/Compliance | PII Guardrail pre‑ingest |
 
+## Enterprise readiness pack
+
+- [MindOps Control Plane API](MindOps-Control-Plane) — policy updates, SLO export/validation, and RCA queries.
+- [Enterprise Day‑Zero Demo Pack](Enterprise-Day-Zero-Demo) — dashboards, SLOs, synthetic incident, RCA output.
+- [Data‑Flow Security Model](Data-Flow-Security-Model) — PII scrubbing points and data egress map.
+- [Enterprise Adoption Guide](Enterprise-Adoption-Guide) — phased rollout + operating model.
+
 ## 🧭 MindOps Constellation
 
 ```mermaid
@@ -175,6 +182,7 @@ Click on any project name to view detailed documentation.
 ## 🧰 Tooling
 
 - [MindOps Orchestrator CLI](MindOps-Orchestrator) — unified CAAT + SLO Copilot + Zero‑Touch + T‑RAG flow.
+- [MindOps Control Plane API](MindOps-Control-Plane) — single gateway service for policies + RCA.
 
 ## 🔗 Project Deep Dives (LinkedIn)
 
