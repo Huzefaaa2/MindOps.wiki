@@ -44,6 +44,16 @@ PYTHONPATH=projects/zero-touch-telemetry/src python3 -m zero_touch_telemetry.cli
   --diff
 ```
 
+Diff-only preview (no apply):
+
+```bash
+PYTHONPATH=projects/zero-touch-telemetry/src python3 -m zero_touch_telemetry.cli \
+  --manifests projects/zero-touch-telemetry/examples/sample_k8s.yaml \
+  --mode gateway \
+  --output-dir out \
+  --diff-only
+```
+
 ## Helm
 
 ```bash
